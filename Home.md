@@ -1,0 +1,32 @@
+# Routes
+/buyCur
+>  Buys Currency and Adds it to a specific wallet
+```
+POST ~ Parameters (PUBLIC KEY, CURRENCY ABBREVIATION, AMOUNT OF TOKENS)
+```
+
+/sellCur
+>  Sell Currency and Subtracts it to a specific wallet
+```
+POST ~ Parameters (PUBLIC KEY, CURRENCY ABBREVIATION, AMOUNT OF TOKENS)
+```
+/send
+>  Send Currency From Person to person
+```
+POST ~ Parameters (RECIPIENT PUBLICKEY, SENDER PUBLICKEY, AMOUNT OF TOKENS, CURRENCY ABBREVIATION)
+```
+/createCurrency
+>  Creates Currency and SubBlockchain for transactions
+```
+POST ~ Parameters (NAME OF CUR, AMOUNT OF TOKENS, CURRENCY ABBREVIATION, LIQUIDITY, OWNER PUBLICKEY) 
+```
+/addBalance
+>  Allows You to Add Balance to an Account for Testing or use
+```
+POST ~ Parameters (PUBLIC KEY, AMOUNT)
+```
+/newTrans
+>  Creates Transaction for Specific Chain or Subchain
+```
+POST ~ Parameters (DATA, PUBLIC KEY, AMOUNT OF TOKENS, CURRENCY ABV)
+```
