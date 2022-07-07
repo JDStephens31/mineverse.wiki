@@ -41,7 +41,7 @@ POST ~ Parameters (DATA, PUBLIC KEY, AMOUNT OF TOKENS, CURRENCY ABV)
 POST ~ Parameters (POLL QUESTION)
 ```
 /vote
->  Creates a Poll to Vote
+>  Add Vote to Poll
 ```
 POST ~ Parameters (HASH, VOTE) VOTE (0 = No, 1 = Yes)
 ```
