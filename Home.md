@@ -1,4 +1,9 @@
 # Routes
+/
+>  Root Route Sends JSON Full Blockchain
+```
+GET
+```
 /buyCur
 >  Buys Currency and Adds it to a specific wallet
 ```
