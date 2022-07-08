@@ -7,7 +7,7 @@ GET
 /mine
 >  Verifies blockchain and updates the blocks if needed
 ```
-GET
+POST ~ Parameters (PUBLIC KEY)
 ```
 /buyCur
 >  Buys Currency and Adds it to a specific wallet
