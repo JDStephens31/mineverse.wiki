@@ -45,3 +45,8 @@ POST ~ Parameters (POLL QUESTION)
 ```
 POST ~ Parameters (HASH, VOTE) VOTE (0 = No, 1 = Yes)
 ```
+/createContract
+>  Creates a Contract Between two people with a  set cost
+```
+POST ~ Parameters (DATA, CONTRACT CREATOR, CONTRACTEE, COST, DAYS IN EFFECT)
+```
