@@ -4,6 +4,11 @@
 ```
 GET
 ```
+/mine
+>  Verifies blockchain and updates the blocks if needed
+```
+GET
+```
 /buyCur
 >  Buys Currency and Adds it to a specific wallet
 ```
