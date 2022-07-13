@@ -55,3 +55,8 @@ POST ~ Parameters (HASH, VOTE) VOTE (0 = No, 1 = Yes)
 ```
 POST ~ Parameters (DATA, CONTRACT CREATOR, CONTRACTEE, COST, DAYS IN EFFECT)
 ```
+/createWallet
+>  Creates a Wallet Connected with the UUID of the Minecraft User
+```
+POST ~ Parameters (UUID)
+```
