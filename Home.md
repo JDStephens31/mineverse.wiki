@@ -4,6 +4,16 @@
 ```
 GET
 ```
+/snapshot
+>  Creates a Backup for the blockchain
+```
+GET
+```
+/reload
+>  Uploads the Backup to the blockchain
+```
+GET
+```
 /mine
 >  Verifies blockchain and updates the blocks if needed
 ```
