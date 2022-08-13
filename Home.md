@@ -65,6 +65,16 @@ POST ~ Parameters (HASH, VOTE) VOTE (0 = No, 1 = Yes)
 ```
 POST ~ Parameters (DATA, CONTRACT CREATOR, CONTRACTEE, COST, DAYS IN EFFECT)
 ```
+/sendIn
+>  Sends Minecraft Items to be stored on the blockchain
+```
+POST ~ Parameters (INVENTORY ITEMS, PLAYERS UUID)
+```
+/recIn
+>  Gets items from the blockchain
+```
+POST ~ Parameters (PLAYERS UUID)
+```
 /createWallet
 >  Creates a Wallet Connected with the UUID of the Minecraft User
 ```
